@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--font-manrope);
+  --font-heading: var(--font-jakarta);
+}
+
+:root {
+  /* LIGHT THEME (Espresso Evening Light Mode adaptation) */
+  --background: #FDF8F5; /* Neutral Color */
+  --foreground: #4E342E; /* Primary Color */
+  --card: #FFFFFF;
+  --card-foreground: #4E342E;
+  --popover: #FFFFFF;
+  --popover-foreground: #4E342E;
+  --primary: #E76F51; /* Secondary Color */
+  --primary-foreground: #FDF8F5;
+  --secondary: #EFE4DD;
+  --secondary-foreground: #4E342E;
+  --muted: #F5EBE6;
+  --muted-foreground: #8D6E63;
+  --accent: #EFE4DD;
+  --accent-foreground: #4E342E;
+  --destructive: #ef4444;
+  --destructive-foreground: #FDF8F5;
+  --border: #E7DBCF;
+  --input: #E7DBCF;
+  --ring: #E76F51;
+  --radius: 0.5rem; /* Shape & Form: 1 (rounded) */
+}
+
+.dark {
+  /* DARK THEME (Espresso Evening) */
+  --background: #3A2520; /* Very Dark Espresso */
+  --foreground: #FDF8F5; /* Neutral Color */
+  --card: #4E342E; /* Primary Color */
+  --card-foreground: #FDF8F5;
+  --popover: #4E342E;
+  --popover-foreground: #FDF8F5;
+  --primary: #E76F51; /* Secondary Color */
+  --primary-foreground: #FDF8F5;
+  --secondary: #5D4037;
+  --secondary-foreground: #FDF8F5;
+  --muted: #5D4037;
+  --muted-foreground: #D7CCC8;
+  --accent: #5D4037;
+  --accent-foreground: #FDF8F5;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #FDF8F5;
+  --border: #5D4037;
+  --input: #5D4037;
+  --ring: #E76F51;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}

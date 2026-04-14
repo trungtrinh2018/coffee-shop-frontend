@@ -1,0 +1,8 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="37" fill="#6F4E37"/>
+  <path d="M50 120C50 131.046 58.9543 140 70 140H110C121.046 140 130 131.046 130 120V70H50V120Z" fill="white"/>
+  <path d="M130 80H140C145.523 80 150 84.4772 150 90V100C150 105.523 145.523 110 140 110H130" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 40C70 40 65 50 75 60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 40C90 40 85 50 95 60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M110 40C110 40 105 50 115 60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</svg>
